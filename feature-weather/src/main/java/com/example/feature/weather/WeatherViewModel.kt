@@ -17,7 +17,7 @@ class WeatherViewModel @Inject constructor(
     fun loadWeather() {
         viewModelScope.launch {
             try {
-                val response = weatherRepository.getWeather(35.17, 33.36)   // ← через репозиторий
+                val response = weatherRepository.getWeather(35.17, 33.36)
                 temperature = response.current.temperature
                 weatherError = ""
             } catch (e: Exception) {
