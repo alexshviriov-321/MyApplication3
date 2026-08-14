@@ -23,4 +23,5 @@ rootProject.name = "My Application"
 include(":app")
 include(":core")
 include(":feature-weather")
+include(":feature-weather-api")
 include(":feature-contacts")
