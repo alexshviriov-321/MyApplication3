@@ -1,5 +1,6 @@
 package com.example.feature.weather
 
+import com.example.feature.weather.api.WeatherRepository
 import dagger.Binds
 import dagger.Module
 import dagger.hilt.InstallIn
